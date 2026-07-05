@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid </title>
+    <link rel="stylesheet" href="styles/style.css">
+
+
+    <style>
+        .container{
+            display: flex;
+            justify-content: space-around;
+            /* gap: 20px; */
+            /* flex-direction: column-reverse; */
+
+
+        }
+        .box{
+            border: 2px solid black;
+            height: 100px;
+            font-size: 2rem;
+
+        }
+        .user-container{
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap:wrap;
+        }
+        .user{
+            border: 2px solid red;
+            height: 100px;
+        }
+
+
+
+        div{
+            font-size: 2rem;
+        }
+        .pic-container{
+            display: flex;
+            border: 3px solid green;
+            justify-content: center;
+            height: 500px;
+            align-items: center;
+        }
+        .picture{
+            border: 3px solid olive;
+            width: 200px;
+            height: 200px;
+        }
+      
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="nav.html">Nevigration</a></li>
+            <li><a href="flex.html">index</a></li>
+            <li><a href="contact.html">contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="pic-container">
+        <div class="picture"><span class="pic">picture</span></div>
+    </div>
+
+    <div class="user-container">
+        <div class="user">user-1</div>
+        <div class="user">user-2</div>
+        <div class="user">user-3</div>
+        <div class="user">user-4</div>
+        <div class="user">user-5</div>
+        <div class="user">user-6</div>
+        <div class="user">user-7</div>
+        <div class="user">user-8</div>
+        <div class="user">user-9</div>
+        <div class="user">user-10</div>
+        <div class="user">user-11</div>
+        <div class="user">user-12</div>
+        <div class="user">user-13</div>
+        <div class="user">user-14</div>
+        <div class="user">user-15</div>
+        <div class="user">user-16</div>
+        <div class="user">user-17</div>
+        <div class="user">user-18</div>
+        <div class="user">user-19</div>
+        <div class="user">user-20</div>
+    </div>
+
+    
+    <!-- .user-container>.user*20>{user-$}  -->
+
+    <div class="container">
+        <div class="box">box-1</div>
+        <div class="box">box-2</div>
+        <div class="box">box-3</div>
+        <div class="box">box-4</div>
+        <div class="box">box-5</div>
+    </div>
+
+
+    <!-- .container>.box*5{box-$} -->
+
+
+
+    
+</body>
+</html>
